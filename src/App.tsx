@@ -7,11 +7,9 @@ import AudioPlayer from './components/AudioPlayer';
 import AmbientParticles from './components/AmbientParticles';
 import Hero from './sections/Hero';
 import Gallery from './sections/Gallery';
-import Video from './sections/Video';
 import Countdown from './sections/Countdown';
 import EventDetails from './sections/EventDetails';
 import Wishes from './sections/Wishes';
-import DigitalEnvelope from './sections/DigitalEnvelope';
 import Closing from './sections/Closing';
 import Footer from './sections/Footer';
 
@@ -68,10 +66,8 @@ function App() {
             <div className="relative z-20">
               <Hero />
               <Gallery />
-              <Video />
               <Countdown />
               <EventDetails />
-              <DigitalEnvelope />
               <Wishes />
               <Closing />
               <Footer />
